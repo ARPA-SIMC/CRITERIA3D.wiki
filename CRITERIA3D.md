@@ -1,4 +1,4 @@
-CRITERIA 3D provides a set of libraries and executables for agro-meteorological and climate analysis.
+CRITERIA3D provides a set of libraries and executables for agro-meteorological and climate analysis.
 
 It includes a numerical solution for three-dimensional water and heat flow in the soil, meteorological data interpolation, daily weather generator, radiation budget, snow accumulation and melt, plant development and plant water uptake.
 
@@ -20,7 +20,7 @@ Graphs are produced using the Qwt plot library (http://qwt.sourceforge.net/) whi
 
 ### License
 
-CRITERIA 3D has been developed under contract issued by ARPAE Hydro Meteo Climate Service, Emilia-Romagna, Italy: http://www.arpae.it/sim/
+CRITERIA3D has been developed under contract issued by ARPAE Hydro Meteo Climate Service, Emilia-Romagna, Italy: http://www.arpae.it/sim/
 
 CRITERIA3D is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later ver
 sion.
