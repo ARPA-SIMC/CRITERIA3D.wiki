@@ -29,27 +29,3 @@ CRITERIA3D has been developed under contract issued by ARPAE Hydro Meteo Climate
 
 CRITERIA3D is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later ver
 sion.
-
-### Authors
-
-Fausto Tomei ftomei@arpae.it - fausto.tomei@gmail.com
-
-Gabriele Antolini	gantolini@arpae.it
-
-Laura Costantini laura.costantini0@gmail.com
-
-Antonio Volta	antonio.volta@agromet.it
-
-Alberto Pistocchi	alberto.pistocchi@jrc.ec.europa.eu
-
-Marco Bittelli marco.bittelli@unibo.it
-
-Margot Van Soetendaal margot@farnet.eu
-
-Vittorio Marletto vmarletto@arpae.it
-
-Franco Zinoni fzinoni@arpae.it
-
-Tomaso Tonelli ttonelli@arpae.it
-
-
