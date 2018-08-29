@@ -12,7 +12,7 @@ To compile it, firstly compile the project MapGraphics, then compile the project
 
 ## Praga.ini
 Before the first execution you have to write a configuration file named `praga.ini` and save it in the directory where PRAGA.exe is located. File have to contain the following informations:
-* [path] where is located your distribution (use / as directory separator). 
+* [path] where is located your distribution (i.e. where /DATA directory is located), using / as directory separator. 
 * [location] your starting location in geographical coordinates (default: Bologna, Italy)
 
 Example:
