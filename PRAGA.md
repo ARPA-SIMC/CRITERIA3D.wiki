@@ -10,6 +10,25 @@ The user interface of PRAGA uses a modified version of [MapGraphics](https://git
 
 To compile it, firstly compile the project MapGraphics, then compile the project _Makeall_PRAGA_.
 
-Scheme of PRAGA libraries:
+## Praga.ini
+Before the first execution you have to write a configuration file named `praga.ini` and save it in the directory where PRAGA.exe is located. File have to contain the following informations:
+* [path] where is located your distribution (use / as directory separator). 
+* [location] your starting location in geographical coordinates (default: Bologna, Italy)
+
+Example:
+
+`[path]`
+
+`pragaPath="C:/github/Criteria3d/"`
+
+`[location]`
+
+`lat=44.5`
+
+`lon=11.35`
+
+
+## PRAGA libraries scheme
 ![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/doc/PRAGA_scheme.png)
+
 
