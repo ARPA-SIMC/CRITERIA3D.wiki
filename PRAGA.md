@@ -1,6 +1,6 @@
-### **PRogram for AGrometeorological Analyses**
+### **PRogram for AGrometeorological Analysis**
 
-PRAGA is a geographical application for agrometeorological and climatic analyses. 
+PRAGA is a geographical application for agrometeorological and climatic analysis. 
 
 ![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/doc/PRAGA_screenshot.png)
 
