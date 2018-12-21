@@ -30,8 +30,7 @@ Example:
 
 
 ## PRAGA libraries scheme
-![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/doc/img/PRAGA_scheme.png)
+![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/DOC/img/PRAGA_scheme.png)
 
-![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/doc/img/PRAGA_scheme.png)
 
 
