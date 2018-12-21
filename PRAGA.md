@@ -5,9 +5,6 @@ PRAGA is a geographical application for agrometeorological and climatic analysis
 ![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/DOC/img/PRAGA_screenshot.png)
 
 
-
-![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/doc/img/PRAGA_screenshot.png)
-
 Currently PRAGA imports only data from ARPAE-SIMC sources: [Arkimet](https://github.com/ARPA-SIMC/arkimet) for meteo points, ERG-5 (Emilia-Romagna Grid at 5x5km) as meteo grid.
 
 The user interface of PRAGA uses a modified version of [MapGraphics](https://github.com/raptorswing/MapGraphics) library.
@@ -33,6 +30,8 @@ Example:
 
 
 ## PRAGA libraries scheme
+![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/doc/img/PRAGA_scheme.png)
+
 ![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/doc/img/PRAGA_scheme.png)
 
 
