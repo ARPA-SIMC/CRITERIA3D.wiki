@@ -1,7 +1,7 @@
 ### **PRogram for AGrometeorological Analysis**
 PRAGA is a geographical application for agrometeorological and climatic analysis.  
 Currently PRAGA imports only data from ARPAE-SIMC sources: [Arkimet](https://github.com/ARPA-SIMC/arkimet) for meteo points, ERG-5 (Emilia-Romagna Grid at 5x5km) as meteo grid.  
-However you can create a new meteo points database (SQLite format) following the scheme in: `/DATA/templete/template_meteo.db`
+However you can create a new meteo points SQLite DB following the scheme in: `/DATA/TEMPLATE/template_meteo.db`
 
 ![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/DOC/img/PRAGA_screenshot.png)
 
