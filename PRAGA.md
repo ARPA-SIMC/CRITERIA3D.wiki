@@ -8,7 +8,7 @@ However you can create a new meteo point SQLite DB following the scheme in: `/DA
 ## How to compile
 * PRAGA uses Qt libraries. Qt distribution (5.7 or newer) is needed.
 * PRAGA uses a modified version of [MapGraphics](https://github.com/raptorswing/MapGraphics) library. Before compiling PRAGA you have to compile the project [MapGraphics.pro](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/mapGraphics/MapGraphics.pro)
-* Eventually compile [bin/Makeall_PRAGA](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/bin/Makeall_PRAGA/Makeall_PRAGA.pro)  
+* After that compile [bin/Makeall_PRAGA](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/bin/Makeall_PRAGA/Makeall_PRAGA.pro)  
 
 ## default.ini
 Before the first execution you have to write a configuration file named **default.ini** and save it in the directory where **PRAGA.exe** is located. The file must contain the following information:
