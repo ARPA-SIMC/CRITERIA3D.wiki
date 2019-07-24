@@ -13,13 +13,16 @@ To compile it, firstly compile the project MapGraphics and then the project _Mak
 
 ## default.ini
 Before the first execution you have to write a configuration file named **default.ini** and save it in the directory where **PRAGA.exe** is located. The file must contain the following information:
-* `[path]` where is located your distribution (i.e. where `/DATA` directory is located), using `/` as directory separator. 
+
+* `[path]`
+`path=` where is located your distribution (i.e. where `/DATA` directory is located), using `/` as directory separator. It can be also a path relative to your **PRAGA.exe** executable, starting with `"./"` (for example, `"./../../"`).
+
 * `[location]` your starting location in geographical coordinates (default: Bologna, Italy), the UTM zone of the starting location (default utm_zone=32), the time zone (default time_zone=1) and a boolean to define if your meteo data are in utc or local time (default is_utc=true).
 
 Example:
 
 `[path]`
-`pragaPath="C:/CRITERIA3D/"`
+`path="C:/CRITERIA3D/"`
 
 `[location]`
 `lat=44.5`
