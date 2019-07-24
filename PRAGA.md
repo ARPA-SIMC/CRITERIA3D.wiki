@@ -18,22 +18,17 @@ Before the first execution you have to write a configuration file named **defaul
 
 * `[location]` your starting location in geographical coordinates (`lat lon`), the UTM zone of the starting location (`utm_zone`), the time zone (`time_zone`) and a boolean to define if your meteo data are in utc or local time (`is_utc`).
 
-Example (location of Bologna, Italy):
-
-[path]  
-path="C:/CRITERIA3D/"  
+**Example** (location of Bologna, Italy):  
   
-`[location]`
-
-`lat=44.5`
-
-`lon=11.35`
-
-`utm_zone=32`
-
-`time_zone = 1`
-
-`is_utc=true`
+`[path]  `
+`path="C:/CRITERIA3D/"  `
+  
+`[location]  `
+`lat=44.5  `
+`lon=11.35  `
+`utm_zone=32  `
+`time_zone = 1  `
+`is_utc=true  ` 
 
 
 ## PRAGA libraries scheme
