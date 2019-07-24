@@ -19,19 +19,13 @@ Before the first execution you have to write a configuration file named **defaul
 Example:
 
 `[path]`
-
 `pragaPath="C:/CRITERIA3D/"`
 
 `[location]`
-
 `lat=44.5`
-
 `lon=11.35`
-
 `utm_zone=32`
-
 `time_zone = 1`
-
 `is_utc=true`
 
 
