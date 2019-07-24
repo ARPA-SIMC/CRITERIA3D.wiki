@@ -5,9 +5,8 @@ Currently PRAGA imports only data from ARPAE-SIMC sources: [Arkimet](https://git
 ![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/DOC/img/PRAGA_screenshot.png)
 
 ## Compile Praga.exe
-The user interface of PRAGA uses a modified version of [MapGraphics](https://github.com/raptorswing/MapGraphics) library.
-
-To compile it, firstly compile the project MapGraphics and then the project _Makeall_PRAGA_.
+* QT libraries (5.7 or following) are needed.
+* The user interface of PRAGA uses a modified version of [MapGraphics](https://github.com/raptorswing/MapGraphics) library. To compile it, firstly compile the project `mapGraphics/MapGraphics.pro` and then the project `bin/Makeall_PRAGA`.
 
 ## default.ini
 Before the first execution you have to write a configuration file named **default.ini** and save it in the directory where **PRAGA.exe** is located. The file must contain the following information:
