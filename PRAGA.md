@@ -2,7 +2,7 @@
 PRAGA is a geographical application for agrometeorological and climatic analyses.  
 Currently PRAGA imports only data from ARPAE-SIMC sources: [Arkimet](https://github.com/ARPA-SIMC/arkimet) for meteo points, ERG-5 (Emilia-Romagna Grid at 5x5km) as meteo grid.  
 
-However you can create a new meteo point (SQLite database) following the scheme in: `/DATA/TEMPLATE/template_meteo.db`
+However you can create a new meteo point (SQLite database) following the scheme of: `/DATA/TEMPLATE/template_meteo.db`
 
 ![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/DOC/img/PRAGA_screenshot.png)
 
@@ -14,7 +14,7 @@ However you can create a new meteo point (SQLite database) following the scheme 
 ## default.ini
 Before the first execution you have to write a configuration file named **default.ini** and save it in the directory where **PRAGA.exe** is located. The file must contain the following information:
 
-* `[project]` `path=` where your distribution is located (i.e. where /bin and /DATA directories are located), using `/` as directory separator. It can be also a relative path to your PRAGA executable, starting with `"./"` (for example, `"./../../"`).
+* `[project]` `path=` where your distribution is located (i.e. where /bin and /DATA directories are located), using `/` as directory separator. It can be also a relative path to your PRAGA executable, starting with `"./"`
 
 * `[location]` your starting location in geographical coordinates (`lat lon`), the UTM zone of the starting location (`utm_zone`), the time zone (`time_zone`) and a boolean defining if your meteo data are in UTC or in local time (`is_utc`).
 
