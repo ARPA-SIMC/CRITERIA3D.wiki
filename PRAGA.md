@@ -11,22 +11,28 @@ The user interface of PRAGA uses a modified version of [MapGraphics](https://git
 
 To compile it, firstly compile the project MapGraphics and then the project _Makeall_PRAGA_.
 
-## Praga.ini
-Before the first execution you have to write a configuration file named **praga.ini** and save it in the directory where **PRAGA.exe** is located. The file must contain the following information:
+## default.ini
+Before the first execution you have to write a configuration file named **default.ini** and save it in the directory where **PRAGA.exe** is located. The file must contain the following information:
 * `[path]` where is located your distribution (i.e. where `/DATA` directory is located), using `/` as directory separator. 
-* `[location]` your starting location in geographical coordinates (default: Bologna, Italy).
+* `[location]` your starting location in geographical coordinates (default: Bologna, Italy), the UTM zone of the starting location (default utm_zone=32), the time zone (default time_zone=1) and a boolean to define if your meteo data are in utc or local time (default is_utc=true).
 
 Example:
 
 `[path]`
 
-`pragaPath="C:/github/Criteria3d/"`
+`pragaPath="C:/CRITERIA3D/"`
 
 `[location]`
 
 `lat=44.5`
 
 `lon=11.35`
+
+`utm_zone=32`
+
+`time_zone = 1`
+
+`is_utc=true`
 
 
 ## PRAGA libraries scheme
