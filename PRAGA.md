@@ -6,10 +6,11 @@ However you can create a new meteo point (SQLite database) following the scheme 
 
 ![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/DOC/img/PRAGA_screenshot.png)
 
-## How to compile
-* PRAGA uses Qt libraries. Qt distribution (5.7 or newer) is needed.
-* PRAGA uses a modified version of [MapGraphics](https://github.com/raptorswing/MapGraphics) library. Before compiling PRAGA you have to compile the project [MapGraphics.pro](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/mapGraphics/MapGraphics.pro)
-* After that compile [bin/Makeall_PRAGA](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/bin/Makeall_PRAGA/Makeall_PRAGA.pro)  
+## How to compile PRAGA
+* PRAGA uses Qt libraries (5.x or newer).
+* PRAGA uses a modified version of [MapGraphics](https://github.com/raptorswing/MapGraphics) library. Before compiling PRAGA you have to compile the project [CRITERIA3D/MapGraphics](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/mapGraphics)
+* PRAGA uses [NetCDF] (https://www.unidata.ucar.edu/software/netcdf) library. On windows you have to download and install NetCDF 4.x library, then set the installation path in the system variable $NC4_INSTALL_DIR 
+* When these dependencies are installed you can compile the project [bin/Makeall_PRAGA](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/bin/Makeall_PRAGA)  
   
 ## PRAGA libraries scheme
 ![](https://github.com/ARPA-SIMC/CRITERIA3D/blob/master/DOC/img/PRAGA_scheme.png)
