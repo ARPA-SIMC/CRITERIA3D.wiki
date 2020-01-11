@@ -1,4 +1,3 @@
-# CRITERIA-3D
 CRITERIA3D is a geographical application that implements three-dimensional water balance for small catchments.
 
 It includes a numerical solution for three-dimensional water and heat flow in the soil, coupled surface and subsurface flow, meteorological data interpolation, radiation budget, crop development and crop water uptake, snow accumulation and melt. It needs hourly meteo data as input. 
