@@ -1,4 +1,4 @@
-CRITERIA3D is a geographical application that implements three-dimensional water balance for small catchments.
+CRITERIA-3D is a geographical application that implements three-dimensional water balance for small catchments.
 
 It includes a numerical solution for three-dimensional water and heat flow in the soil, coupled surface and subsurface flow, meteorological data interpolation, radiation budget, crop development and crop water uptake, snow accumulation and melt. It needs hourly meteo data as input. 
 
@@ -12,7 +12,7 @@ Dependencies:
 
 When the dependencies are installed you can compile the project bin/Makeall_CRITERIA3D
 
-## soilFluxes3D library
+## SoilFluxes3D  library (agrolib/soilFluxes3D)
 SoilFluxes3D is a numerical solution for flow equations of water and heat in the soil, in a three-dimensional domain.
 Surface water flow is described by the two-dimensional parabolic approximation of the St. Venant equation, using Manning’s equation of motion; subsurface water flow is described by the three-dimensional Richards’ equation for the unsaturated zone and by three-dimensional Darcy’s law for the saturated zone, using an integrated finite difference formulation.
 
