@@ -1,0 +1,1 @@
+The VINE3D database contains all the parameters related to the grapevine varieties and training systems, the information on the computational model units, and the agronomic operations performed in each fields.
