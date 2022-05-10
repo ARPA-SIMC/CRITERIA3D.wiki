@@ -1,7 +1,7 @@
 A VINE3D project is a collection of data sources needed to simulate a specific region of interest. The project information are contained in a .ini file, containing the following information:
 
 * [location]
-** lat: latitude of the area interest (used to center the initial maps in GUI interface) 
+* * lat: latitude of the area interest (used to center the initial maps in GUI interface) 
 ** lon: Longitude of the area interest (used to center the initial maps in GUI interface)
 ** utm_zone: Universal Transverse Mercator (UTM) zone for projecting geographic data from geographical coordinates to metric coordinates 
 ** is_utc: boolean for specifying whether the meteorological data are given in Universal Time Convention (UTC)
